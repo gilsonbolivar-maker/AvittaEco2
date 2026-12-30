@@ -311,7 +311,7 @@ export const SessionRoomView: React.FC<SessionRoomViewProps> = ({
             <button
               type="button"
               onClick={onResumeEmergency}
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#4a7c59] px-5 py-2.5 text-sm font-bold text-[#faf7f0] transition-colors hover:bg-[#3d694b]"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#4a7c59] px-5 py-2.5 text-sm font-bold text-[#faf7f0] shadow-btn transition-all duration-200 hover:bg-[#3d694b] active:scale-[0.99]"
             >
               <PlayCircle className="h-5 w-5" aria-hidden="true" />
               <span>Retomar sessão agora</span>
@@ -599,7 +599,7 @@ export const SessionRoomView: React.FC<SessionRoomViewProps> = ({
             <div className="space-y-2.5 pt-1">
               <button
                 type="submit"
-                className="min-h-[50px] w-full rounded-xl bg-[#4a7c59] px-5 py-3 text-base font-bold text-[#faf7f0] transition-colors hover:bg-[#3d694b]"
+                className="min-h-[50px] w-full rounded-xl bg-[#4a7c59] px-5 py-3 text-base font-bold text-[#faf7f0] shadow-btn transition-all duration-200 hover:bg-[#3d694b] active:scale-[0.99]"
               >
                 Encerrar e guardar no histórico
               </button>

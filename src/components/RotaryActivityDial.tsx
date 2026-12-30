@@ -156,7 +156,7 @@ export const RotaryActivityDial: React.FC<RotaryActivityDialProps> = ({
           onPointerMove={handlePointerMove}
           onPointerUp={handlePointerUp}
           onPointerCancel={handlePointerUp}
-          className="relative flex h-[244px] w-[244px] touch-none select-none items-center justify-center rounded-full border-2 border-[#c6d4c7] bg-[#efe9dc] shadow-[0_12px_32px_rgba(45,64,50,0.12)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4a7c59] sm:h-[286px] sm:w-[286px]"
+          className="dial-face relative flex h-[244px] w-[244px] touch-none select-none items-center justify-center rounded-full border-2 border-[#c6d4c7] bg-[#efe9dc] shadow-dial focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4a7c59] sm:h-[286px] sm:w-[286px]"
           style={{
             cursor: isDragging ? 'grabbing' : 'grab',
           }}
@@ -272,7 +272,7 @@ export const RotaryActivityDial: React.FC<RotaryActivityDialProps> = ({
             }}
             aria-label={`ENTRE em ${selectedArea?.name ?? 'atividade'}`}
             data-testid="dial-enter-button"
-            className="relative z-10 flex h-[108px] w-[108px] flex-col items-center justify-center rounded-full border-4 border-[#bfd6c3] bg-[#4a7c59] text-[#faf7f0] shadow-[0_6px_20px_rgba(45,74,54,0.28)] transition-transform hover:scale-[1.03] hover:bg-[#3d6a4b] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2d5238] sm:h-[124px] sm:w-[124px]"
+            className="relative z-10 flex h-[108px] w-[108px] flex-col items-center justify-center rounded-full border-4 border-[#bfd6c3] bg-[#4a7c59] text-[#faf7f0] shadow-enter transition-all duration-200 hover:scale-[1.03] hover:bg-[#3d6a4b] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2d5238] sm:h-[124px] sm:w-[124px]"
           >
             <span className="text-lg font-extrabold tracking-widest sm:text-xl">
               ENTRE
@@ -289,7 +289,7 @@ export const RotaryActivityDial: React.FC<RotaryActivityDialProps> = ({
             onSelectIndex(stepActivityIndex(selectedIndex, -1, activities.length))
           }
           aria-label="Girar seletor para atividade anterior"
-          className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#d4ccb9] bg-[#faf7f0] px-4 py-2 text-sm font-medium text-[#2c3b30] transition-colors hover:border-[#4a7c59] hover:bg-[#e7efe8] hover:text-[#1d3a26] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a7c59]"
+          className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#d4ccb9] bg-[#faf7f0] px-4 py-2 text-sm font-medium text-[#2c3b30] transition-all duration-200 hover:border-[#4a7c59] hover:bg-[#e7efe8] hover:text-[#1d3a26] hover:shadow-card active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a7c59]"
         >
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           <span>Girar</span>
@@ -305,7 +305,7 @@ export const RotaryActivityDial: React.FC<RotaryActivityDialProps> = ({
             onSelectIndex(stepActivityIndex(selectedIndex, 1, activities.length))
           }
           aria-label="Girar seletor para próxima atividade"
-          className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#d4ccb9] bg-[#faf7f0] px-4 py-2 text-sm font-medium text-[#2c3b30] transition-colors hover:border-[#4a7c59] hover:bg-[#e7efe8] hover:text-[#1d3a26] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a7c59]"
+          className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#d4ccb9] bg-[#faf7f0] px-4 py-2 text-sm font-medium text-[#2c3b30] transition-all duration-200 hover:border-[#4a7c59] hover:bg-[#e7efe8] hover:text-[#1d3a26] hover:shadow-card active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a7c59]"
         >
           <span>Girar</span>
           <RotateCw className="h-4 w-4" aria-hidden="true" />

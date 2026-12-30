@@ -331,7 +331,7 @@ export const AreaSpaceView: React.FC<AreaSpaceViewProps> = ({
           <button
             type="button"
             onClick={onBackToDial}
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#cfc7b6] bg-[#faf7f0] px-3.5 py-2 text-sm font-semibold text-[#2c3b30] transition-colors hover:border-[#4a7c59] hover:bg-[#e7efe8] hover:text-[#1d3a26]"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#cfc7b6] bg-[#faf7f0] px-3.5 py-2 text-sm font-semibold text-[#2c3b30] transition-all duration-200 hover:border-[#4a7c59] hover:bg-[#e7efe8] hover:text-[#1d3a26] hover:shadow-card active:scale-[0.98]"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             <span>Voltar ao seletor</span>
@@ -343,7 +343,7 @@ export const AreaSpaceView: React.FC<AreaSpaceViewProps> = ({
         </div>
 
         <div className="space-y-1">
-          <h1 className="text-2xl font-bold tracking-tight text-[#1d2921] sm:text-3xl">
+          <h1 className="font-display text-2xl font-bold tracking-tight text-[#1d2921] sm:text-3xl">
             Espaço: <span className="text-[#2f5d3e]">{area.name}</span>
           </h1>
           <p className="max-w-2xl text-sm leading-relaxed text-[#516156] sm:text-base">
@@ -356,11 +356,11 @@ export const AreaSpaceView: React.FC<AreaSpaceViewProps> = ({
         {/* LEFT COLUMN: A ESTANTE */}
         <section
           aria-labelledby="area-shelf-heading"
-          className="space-y-4 rounded-2xl border border-[#dcd4c3] bg-[#faf7f0]/95 p-5 sm:p-6 lg:col-span-6"
+          className="space-y-4 rounded-2xl border border-[#dcd4c3] bg-[#faf7f0]/95 p-5 shadow-card sm:p-6 lg:col-span-6"
         >
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 id="area-shelf-heading" className="text-lg font-bold text-[#1d2921]">
+              <h2 id="area-shelf-heading" className="font-display text-lg font-bold text-[#1d2921]">
                 Estante de {area.name}
               </h2>
               <p className="text-xs text-[#516156]">
@@ -374,7 +374,7 @@ export const AreaSpaceView: React.FC<AreaSpaceViewProps> = ({
                 setMatError(null);
                 setMatFeedback(null);
               }}
-              className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-[#4a7c59]/45 bg-[#e3efe5] px-3.5 py-2 text-sm font-semibold text-[#1f4a2d] transition-colors hover:bg-[#d5e8d9]"
+              className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl border border-[#4a7c59]/45 bg-[#e3efe5] px-3.5 py-2 text-sm font-semibold text-[#1f4a2d] transition-all duration-200 hover:bg-[#d5e8d9] hover:shadow-card active:scale-[0.98]"
             >
               <Plus className="h-4 w-4" aria-hidden="true" />
               <span>{showAddForm ? 'Fechar cadastro' : 'Trazer material'}</span>
@@ -541,7 +541,7 @@ export const AreaSpaceView: React.FC<AreaSpaceViewProps> = ({
               <button
                 type="submit"
                 disabled={savingMat}
-                className="min-h-[48px] w-full rounded-xl bg-[#4a7c59] px-4 py-2.5 text-sm font-bold text-[#faf7f0] transition-colors hover:bg-[#3d694b] disabled:opacity-60"
+                className="min-h-[48px] w-full rounded-xl bg-[#4a7c59] px-4 py-2.5 text-sm font-bold text-[#faf7f0] shadow-btn transition-all duration-200 hover:bg-[#3d694b] active:scale-[0.99] disabled:opacity-60"
               >
                 {savingMat ? 'Guardando na estante...' : 'Guardar na estante'}
               </button>
@@ -657,10 +657,10 @@ export const AreaSpaceView: React.FC<AreaSpaceViewProps> = ({
         <div className="space-y-6 lg:col-span-6">
           <form
             onSubmit={handleStartSubmit}
-            className="space-y-4 rounded-2xl border border-[#dcd4c3] bg-[#faf7f0]/95 p-5 sm:p-6"
+            className="space-y-4 rounded-2xl border border-[#dcd4c3] bg-[#faf7f0]/95 p-5 shadow-card sm:p-6"
             noValidate
           >
-            <h2 className="text-lg font-bold text-[#1d2921]">
+            <h2 className="font-display text-lg font-bold text-[#1d2921]">
               Preparar sessão em {area.name}
             </h2>
 
@@ -817,7 +817,7 @@ export const AreaSpaceView: React.FC<AreaSpaceViewProps> = ({
 
             <button
               type="submit"
-              className="flex min-h-[54px] w-full items-center justify-center gap-2 rounded-xl bg-[#4a7c59] px-6 py-3.5 text-lg font-bold text-[#faf7f0] transition-colors hover:bg-[#3d694b] active:scale-[0.99]"
+              className="flex min-h-[54px] w-full items-center justify-center gap-2 rounded-xl bg-[#4a7c59] px-6 py-3.5 text-lg font-bold text-[#faf7f0] shadow-btn transition-all duration-200 hover:bg-[#3d694b] active:scale-[0.99]"
             >
               <span>Entrar na sala</span>
               <ArrowRight className="h-5 w-5" aria-hidden="true" />

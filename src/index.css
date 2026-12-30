@@ -16,6 +16,30 @@
     --avitta-amber: #b38314;
     --avitta-shield-bg: #3a2c05;
     --avitta-shield-text: #fef3c7;
+
+    /* Elevation — layered shadows tinted with the deep botanical green,
+       so depth reads as shade, not generic grey. Light falls from above:
+       a tight contact shadow plus a soft, wide ambient one. */
+    --shadow-card: 0 1px 2px rgba(45, 64, 50, 0.05), 0 10px 24px -12px rgba(45, 64, 50, 0.16);
+    --shadow-lift: 0 2px 4px rgba(45, 64, 50, 0.06), 0 20px 36px -14px rgba(45, 64, 50, 0.22);
+    --shadow-btn: 0 1px 2px rgba(29, 41, 33, 0.16), 0 8px 16px -8px rgba(45, 74, 54, 0.45);
+    --shadow-dial:
+      inset 0 2px 5px rgba(255, 255, 255, 0.6),
+      inset 0 -12px 26px rgba(130, 112, 82, 0.14),
+      0 18px 36px -12px rgba(45, 64, 50, 0.24),
+      0 3px 8px rgba(45, 64, 50, 0.08);
+    --shadow-enter:
+      inset 0 1px 0 rgba(250, 247, 240, 0.28),
+      inset 0 -6px 14px rgba(29, 58, 38, 0.28),
+      0 10px 22px -6px rgba(45, 74, 54, 0.5),
+      0 2px 6px rgba(45, 74, 54, 0.25);
+
+    /* Radii — one scale: controls 12px, cards 16px, pills/circles full */
+    --radius-control: 0.75rem;
+    --radius-card: 1rem;
+
+    /* Motion — one easing curve for every UI transition */
+    --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   html,
@@ -45,6 +69,38 @@
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
+}
+
+/* Display type — system serif stack for headings; 100% offline */
+.font-display {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  letter-spacing: -0.01em;
+}
+
+/* Elevation utilities — pair with Tailwind layout/color classes */
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+.shadow-lift {
+  box-shadow: var(--shadow-lift);
+}
+
+.shadow-btn {
+  box-shadow: var(--shadow-btn);
+}
+
+.shadow-dial {
+  box-shadow: var(--shadow-dial);
+}
+
+.shadow-enter {
+  box-shadow: var(--shadow-enter);
+}
+
+/* Dial face — soft radial light so the housing reads as a physical plate */
+.dial-face {
+  background-image: radial-gradient(circle at 50% 36%, #f9f4e8 0%, #f1ebdb 52%, #e6dcc4 100%);
 }
 
 .pb-safe {

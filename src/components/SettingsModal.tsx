@@ -198,7 +198,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
 
                 <button
                   type="submit"
-                  className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#4a7c59] px-5 py-3 text-base font-bold text-[#faf7f0] transition-colors hover:bg-[#3d694b]"
+                  className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#4a7c59] px-5 py-3 text-base font-bold text-[#faf7f0] shadow-btn transition-all duration-200 hover:bg-[#3d694b] active:scale-[0.99]"
                 >
                   <Plus className="h-5 w-5" aria-hidden="true" />
                   <span>Incluir atividade</span>

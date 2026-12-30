@@ -42,7 +42,7 @@ export const DialHomeView: React.FC<DialHomeViewProps> = ({
             </span>
             <span>Tudo guardado só neste aparelho</span>
           </p>
-          <h1 className="text-2xl font-bold tracking-tight text-[#1d2921] [text-wrap:balance] sm:text-3xl">
+          <h1 className="font-display text-2xl font-bold tracking-tight text-[#1d2921] [text-wrap:balance] sm:text-3xl">
             Escolha sua atividade no seletor
           </h1>
           <p className="max-w-xl text-sm leading-relaxed text-[#516156] sm:text-base">
@@ -56,7 +56,7 @@ export const DialHomeView: React.FC<DialHomeViewProps> = ({
           onClick={onOpenSettings}
           aria-label="Abrir configurações"
           data-testid="settings-gear-button"
-          className="inline-flex min-h-[48px] items-center gap-2 rounded-xl border border-[#c9d7ca] bg-[#faf7f0] px-4 py-2.5 text-sm font-semibold text-[#1d2921] transition-colors hover:border-[#4a7c59] hover:bg-[#e7efe8] hover:text-[#1d3a26] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a7c59] shrink-0"
+          className="inline-flex min-h-[48px] items-center gap-2 rounded-xl border border-[#c9d7ca] bg-[#faf7f0] px-4 py-2.5 text-sm font-semibold text-[#1d2921] transition-all duration-200 hover:border-[#4a7c59] hover:bg-[#e7efe8] hover:text-[#1d3a26] hover:shadow-card active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4a7c59] shrink-0"
         >
           <Settings className="h-5 w-5 text-[#4a7c59]" aria-hidden="true" />
           <span>Configurações</span>
@@ -66,7 +66,7 @@ export const DialHomeView: React.FC<DialHomeViewProps> = ({
       <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
         <section
           aria-label="Seletor do Ecossistema"
-          className="flex flex-col items-center justify-center rounded-2xl border border-[#dcd4c3] bg-[#faf7f0]/90 px-4 py-6 sm:p-8 lg:col-span-7"
+          className="flex flex-col items-center justify-center rounded-2xl border border-[#dcd4c3] bg-[#faf7f0]/90 px-4 py-6 shadow-lift sm:p-8 lg:col-span-7"
         >
           <RotaryActivityDial
             activities={activities}
@@ -78,14 +78,14 @@ export const DialHomeView: React.FC<DialHomeViewProps> = ({
 
         <aside className="space-y-5 lg:col-span-5">
           {selectedArea && (
-            <div className="space-y-4 rounded-2xl border border-[#c5d6c7] bg-[#e9f1ea]/90 p-6">
+            <div className="space-y-4 rounded-2xl border border-[#c5d6c7] bg-[#e9f1ea]/90 p-6 shadow-card">
               <div className="space-y-1">
                 <p className="text-xs font-medium text-[#47604f]">
                   Área selecionada no seletor
                 </p>
                 <h2
                   data-testid="tuned-area-title"
-                  className="text-2xl font-bold tracking-tight text-[#254d32]"
+                  className="font-display text-2xl font-bold tracking-tight text-[#254d32]"
                 >
                   {selectedArea.name}
                 </h2>
